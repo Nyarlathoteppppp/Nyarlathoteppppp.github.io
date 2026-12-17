@@ -58,7 +58,7 @@ figure{grid-area:1/2/3/3;position:relative;margin:0 -6% 0 -1%}
 canvas{display:block;image-rendering:pixelated}
 #trike{cursor:grab;width:100%;touch-action:pan-y}
 #trike:active{cursor:grabbing}
-figcaption{position:absolute;bottom:2%;width:100%;text-align:center;font:21px VT323,monospace;letter-spacing:.5px;color:var(--dim);pointer-events:none}
+figcaption{position:absolute;bottom:2%;width:100%;text-align:center;font:21px VT323,monospace;letter-spacing:.5px;color:var(--dim)}
 #skyline{width:100%;height:clamp(175px,23vw,276px);border-bottom:1px solid var(--line)}
 h2{font-size:42px;line-height:1;margin-bottom:28px}
 h3{font-size:inherit}
