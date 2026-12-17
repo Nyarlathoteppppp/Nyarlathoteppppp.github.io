@@ -54,11 +54,12 @@ h1{grid-area:1/1/2/2;align-self:end;width:100%;font-size:78px;line-height:1;marg
 h1 svg{display:block;width:96%;height:auto;fill:var(--ink);filter:drop-shadow(0 0 6px var(--line))}
 .bio p{margin-bottom:19px}
 .github{display:inline-block}
-figure{grid-area:1/2/3/3;position:relative;margin:0 -6% 0 -1%}
+figure{grid-area:1/2/3/3;position:relative;margin:0 -14% 0 4%;transform:translateY(-35px)}
 canvas{display:block;image-rendering:pixelated}
-#trike{cursor:grab;width:100%;touch-action:pan-y}
+#trike{width:100%;background:center/contain no-repeat url(hatcher.webp)}
+#trike.ready{cursor:grab;touch-action:pan-y;background:none}
 #trike:active{cursor:grabbing}
-figcaption{position:absolute;bottom:2%;width:100%;text-align:center;font:21px VT323,monospace;letter-spacing:.5px;color:var(--dim)}
+figcaption{position:absolute;bottom:-3%;width:100%;text-align:center;font:21px VT323,monospace;letter-spacing:.5px;color:var(--dim)}
 #skyline{width:100%;height:clamp(175px,23vw,276px);border-bottom:1px solid var(--line)}
 h2{font-size:42px;line-height:1;margin-bottom:28px}
 h3{font-size:inherit}
@@ -79,6 +80,7 @@ footer{justify-content:space-between;gap:16px;padding-block:28px;flex-wrap:wrap}
 @media(max-width:1000px){
   :root{--pad:5vw}
   body{font-size:16px}
+  figure{margin:0 -8% 0 3%;transform:translateY(-22px)}
   .themes{margin-left:22px}
   .bar,.status,footer{padding-inline:20px}
   nav{font-size:22px}
@@ -95,16 +97,16 @@ footer{justify-content:space-between;gap:16px;padding-block:28px;flex-wrap:wrap}
   .status i{height:12px;width:7px}
   section{padding-block:34px}
   #about{display:flex;flex-direction:column;align-items:stretch;padding:35px var(--pad) 22px}
-  h1{margin-bottom:1%}
+  h1{margin-bottom:-2%}
   h1 svg{width:min(100%,470px)}
   h2{font-size:34px;margin-bottom:22px}
   .bio p{margin-bottom:15px}
-  figure{width:min(100%,365px);margin:-14px auto 25px}
+  figure{width:min(100%,365px);margin:8px auto 25px;transform:none}
   .bio{order:1}
-  figcaption{font-size:19px;bottom:1%}
+  figcaption{font-size:19px;bottom:-2%}
   dl{display:block}
   dd{margin:5px 0 21px}
-  dd:last-child{margin-bottom:1%}
+  dd:last-child{margin-bottom:-2%}
   footer{flex-direction:column;align-items:start;font-size:14px}
   .console{padding:12px}
   .shortcuts{gap:6px}
